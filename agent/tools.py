@@ -54,11 +54,3 @@ def get_today_date() -> str:
     only use if a user exist and an item is present for refund"""
     logging.info(f"using the date tool")
     return date.today().isoformat()
-
-# print(get_user_purchase_history.invoke("user123"))
-# book = PurchaseItem(name="book")
-# pen = PurchaseItem(name="pen")
-# print(calculate_right_refund.invoke({"user":"user123",
-#                                     "items":[book,pen]}))
-print(issue_refund_ticket.invoke({"user":"user123",  "refund_amount":30}))
-print(get_today_date.invoke("user123"))

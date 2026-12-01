@@ -1,0 +1,13 @@
+# Local model server for the agent and the LLM judge, no cloud keys.
+#   docker compose up -d
+#   docker compose exec ollama ollama pull qwen2.5:3b
+# Docker on a Mac runs on the CPU; a native Ollama install with a larger model is faster and a better judge.
+services:
+  ollama:
+    image: ollama/ollama:latest
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+volumes:
+  ollama:
