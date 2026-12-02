@@ -1,6 +1,0 @@
-python-dotenv>=1.0.0
-langchain>=1.4.7
-langchain-openai>=1.7.2
-pydantic>=2.14.1
-langchain-ollama>=1.1.0
-deepeval>=4.3.1
