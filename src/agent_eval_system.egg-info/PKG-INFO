@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: agent-eval-system
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: langchain>=1.4.7
+Requires-Dist: langchain-openai>=1.7.2
+Requires-Dist: pydantic>=2.14.1
+Requires-Dist: langchain-ollama>=1.1.0
+Requires-Dist: deepeval>=4.3.1
+
+# agent-eval-system
+eval system around a refund agent

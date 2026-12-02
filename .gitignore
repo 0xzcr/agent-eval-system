@@ -2,3 +2,7 @@
 .deepeval/
 .venv/
 .env
+__pycache__/
+*.pyc
+eval_log
+eval_run.log
